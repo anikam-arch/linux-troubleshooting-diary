@@ -1,0 +1,30 @@
+# Website down: Nginx service stopped
+
+
+##problem
+The website did not load.(I stopped Nginx on purpose for practice.)
+
+
+## checks
+1.curl -I http://localhost
+2.systemctl status nginx
+
+
+## cause
+The Nginx service was Stopped.
+
+
+# fix
+sudo systemctl start nginx
+
+
+## Result
+The website Returned 200 Ok.
+
+## Proof
+[Real terminal output](002-evidence.txt)
+
+## what i learned
+-If a website does not load,I should check wheater Nginx is running.
+-"systemctl status nginx" shows the service status.
+-After a fix , i should test the website again to cobfirm that it works.
