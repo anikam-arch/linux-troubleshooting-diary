@@ -21,3 +21,16 @@ Started the backend app again.
 ## Result
 curl -I http://localhost: returned 200 OK.
 
+## key output 
+---
+HTTP/1.1 502 Bad Gateway
+Active: active (running)
+HTTP/1.1 200 OK
+---
+
+# Proof
+[full terminal output](001-evidence.txt)
+
+## What I learned
+-A 502 does not always mean Nginx is down. the app behind it may be stopped. 
+-A small typing mistake in command can cause an error, so i check the command carefully before running it.
